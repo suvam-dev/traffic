@@ -1,0 +1,8 @@
+# Ignore all python source files
+*.py
+# Ignore CLAUDE.md
+CLAUDE.md
+# Ignore Catboost dynamic run logs
+catboost_info/
+# Ignore macOS files
+.DS_Store
